@@ -8,4 +8,4 @@ We have a very open and friendly environment with our client and if anyone will 
 
 Project is considered done when we have a desktop application that works and our client is pleased with the result. (We currently can't say exactly how the project will look like in the end, because there are many variables that are not set yet.)
 
-Raw project plan, will be edited as soon as anything changes
+**Raw project plan, will be edited as soon as anything changes
