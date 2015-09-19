@@ -10,6 +10,6 @@ The desktop application will allow user to enter his/her parking lot image/size 
 
 The program will be written in Java. The source code will be maintained using Eclipse IDE default project format. Compilation will also be done using vanilla Eclipse tools.
 
-**Technologies used:** Github, Bitbucket, SourceTree, Eclipse
+**Technologies used:** Github, Bitbucket (potentially), SourceTree, Eclipse
 
 **[Team members & roles](https://github.com/OFFLlNE/PSP/wiki/Team-members-&-roles)**
