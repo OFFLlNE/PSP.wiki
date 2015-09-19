@@ -1,4 +1,4 @@
-**Lauri Välja** (valjalauri@gmail.com): Team Leader, Public relations, Github Wiki, Front-end
+**Lauri Välja** (valjalauri@gmail.com): Team Leader, Public relations, Github Wiki, Tester, Front-end
 
 **Laimis Dalke** (laimis94@hotmail.com): Back-end Programmer
 
