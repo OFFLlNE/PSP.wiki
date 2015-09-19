@@ -3,17 +3,17 @@
 **Things we are planning to finish during October**
 * Algorithm to return Robot parking spaces into given parking lot
 * Visual prototype which shows the difference between normal vs robot parking lot
-* Preparations for 2nd Iteration
+* [2nd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Second-iteration)
 
 **Things we are planning to finish during November**
 * Finish the desktop application
-* 3rd Iteration
+* [3rd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Third-iteration)
 
 **Things we are planning to finish during December**
 * Testing the application
 * Debugging if there is anything problematic
 * Hand over the finished product
-* Final iteration
+* [Final iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Fourth-iteration)
 
 
 ## Communication means
