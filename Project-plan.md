@@ -7,9 +7,12 @@
 
 **Things we are planning to finish during November**
 * Finish the desktop application
+* Implement car swapping/moving algorithm
 * [3rd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Third-iteration)
 
 **Things we are planning to finish during December**
+* Adding minor details
+* polishing whole app
 * Testing the application
 * Debugging if there is anything problematic
 * Hand over the finished product
