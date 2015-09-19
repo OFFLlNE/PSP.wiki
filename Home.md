@@ -1,4 +1,4 @@
-### Welcome to Pit Stop Parking Wiki page!
+**# Welcome to Pit Stop Parking Wiki page!**
 
 The desktop application will allow user to enter his/her parking lot image/size into the program. The program will give the user Robot parking lot in the same space, but with more parking spots.
 
