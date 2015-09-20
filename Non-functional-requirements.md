@@ -7,5 +7,3 @@
 *Robot speed has to be changable in 1-3 clicks
 
 *Changing the amount of cars in the parking lot has to be on the main menu (1-2 click away)
-
-*Program has to save parking lot data
