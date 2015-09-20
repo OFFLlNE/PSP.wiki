@@ -1,27 +1,27 @@
-- laseb kasutajal jpg, vms pildifaili alusel joonestada desktopile parkla mõõtkavas kujutise, mis sisaldab avasid (uksed, liftid, aknad,vms)
+- Allows the user to draw the shape of the parking lot (including the doors, windows, elevators etc) from a jpg or other image file.
 
-- arvutab selle kujundi alusel kaks erinevat optimaalset parkimise mudelid (tavalise parkla ja Pit Stop lahenduse)
+- Calculates two different optimal parking models based on the shape (a standard car park and the Pit Stop solution)
 
-- näitab parkimiskohtade arvu võrdlust tavaparkimise ja Pit Stopi vahel
+- Shows a comparison of the number of parking spaces between a standard car park and the Pit Stop solution
 
-- Kasutaja saab muuta autode, robotide, platvormide ja nende koosluste liikumise aega reaalajas, mis arvestab mõõtkava.
+- Allows the user to modify the time of the movement of cars, robots, platforms in real time
 
-- Kasutaja saab muuta parklasse sisenevate ja väljuvate autode arvu ajaühikus, eraldi nii sisse kui välja kogust.
+- Allows the user to modify the rate at which cars enter and exit the parking lot
 
-- Kasutaja saab muuta robotite arvu
+- Allows the user to modify the number of robots
 
-- Platvormide arv robotparklas on parkimiskohtade arv x 4, platvormid saavad asuda kas autode all või tühjal parkimiskohal, robotid ei saa neist „läbi“ sõita vaid saab neid kaasa haakida või neist mööduda
+- The number of platforms in the robot parkinglot is 4 times the number of parking spaces. Platforms can be located either under cars or in empty parking spaces. Robots cannot move "through" them - they can only either hook them or pass them by
 
-- Robotid liiguvad  valdavalt x ja y teljel, ning vajadusel 360 kraadi. Robotid ei liigu diagonaalis.
+- Robots move along the x and y axes and 360 degrees if necessary. Robots do not move diagonally.
 
-- Auto ülesse tõstmise aeg lüüsis … sek. (täidame tühikud õige pea)
+- The time it takes to lift up a car: ... seconds
 
-- Robotite kiirus otse suunal … m/s
+- The speed at which robots move straight: ... m/s
 
-- Robotite kiirus külgsuunal … m/s
+- The speed at which robots move sideways: ... m/s
 
-- Robotite kiirus platvormi haakimisel … sek
+- The time it takes to hook a platform: ... seconds
 
-- Robotite kiirus auto alla koos platvormidega asetsemisel … sek
+- The time it takes for the robot to move beneath the car with the platform: ... seconds
 
-- Robotite kiirus auto 180 kraadi pöördel … sek
+- The time it takes for a the robot to turn a car 180 degrees: ... seconds
