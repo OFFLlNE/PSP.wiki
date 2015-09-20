@@ -9,3 +9,5 @@
 *Changing the amount of cars in the parking lot has to be on the main menu (1-2 click away)
 
 *Respond to user actions within 2 seconds
+
+*User has to be able to change parking lot details manually
