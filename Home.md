@@ -1,6 +1,7 @@
 ## **Welcome to Pit Stop Parking Wiki page!**
 
 The desktop application will allow user to enter his/her parking lot image/size into the program. The program will give the user Robot parking lot in the same space, but with more parking spots.
+For example an user inserts his parking lot image (jpg,png) into the file. It opens up as a background in the program, where user can manually insert walls/parking spaces/posts/exits according to the image. Then our algorithm will calculate the most optimal parking lot according to given size. We will get more parking spaces because with robots moving the cars there is no need for the drive-ways for cars to get to their spot. Robots will automatically stack cars next to each other according to the time the car user plans to park.(There is a comparison of those parking lots under this [link](https://github.com/OFFLlNE/PSP/wiki/Project), where on the left side is the optimized robot parking lot and on the right is the parking lot user has drawn)
 
 **[Non-Functional requirements](https://github.com/OFFLlNE/PSP/wiki/Non-functional-requirements)**
 
