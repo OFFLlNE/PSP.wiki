@@ -25,7 +25,7 @@
 
 
 ## Communication means
-We agreed with our client that we will communicate face-to-face and if needed then via Skype or any other similar instant messaging. If we have something to show for the client, we will contact and set up a meeting. We also agreed on some deadlines involving the project.
+We agreed with our client that we will communicate face-to-face and if needed via Skype or any other similar instant messaging. If we have something to show for the client, we will contact and set up a meeting. We also agreed on some deadlines involving the project. We will meet before every iteration face-to-face. Also we communicate alot via emails.
 
 ## Work process
 We will show our progress by using visual prototypes. We have discussed with our client what is needed to be done and we have a pretty clear vision what do we have to have in the end. The project will be built as follows: Priit ja Laimis have already made a visual prototype which we demonstrated to the client and he liked it. Laimis is going to be working on the algorithm that is needed for the prototype to work as our client wants it. Erki is going to help Laimis with that back-end programming. Priit will be making the visual prototype better to understand and add minor details to it. Lauri will write test and be sending direct feedback to the customer, everyone(team members and client) is going to review the code and ask some of our friends to do the same. Since our program is not for the end-user then I could say that our client and our overall team who is conencted with this project will validate and review and test the program itself.
