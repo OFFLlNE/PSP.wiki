@@ -4,12 +4,14 @@
 * Algorithm to return Robot parking spaces into given parking lot
 * Visual prototype which shows the difference between normal vs robot parking lot
 * Functional requirements #1-3
+* Testing the application
 * [2nd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Second-iteration)
 
 **Things we are planning to finish during November**
 * Finish the desktop application
 * Implement car swapping/moving algorithm
 * Functional requirements #4-6
+* Testing the application
 * [3rd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Third-iteration)
 
 **Things we are planning to finish during December**
