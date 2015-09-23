@@ -3,11 +3,13 @@
 **Things we are planning to finish during October**
 * Algorithm to return Robot parking spaces into given parking lot
 * Visual prototype which shows the difference between normal vs robot parking lot
+* Functional requirements #1-3
 * [2nd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Second-iteration)
 
 **Things we are planning to finish during November**
 * Finish the desktop application
 * Implement car swapping/moving algorithm
+* Functional requirements #4-6
 * [3rd Iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Third-iteration)
 
 **Things we are planning to finish during December**
@@ -16,6 +18,7 @@
 * Testing the application
 * Debugging if there is anything problematic
 * Hand over the finished product
+* Functional requirement #7
 * [Final iteration](https://courses.cs.ut.ee/2015/tvp/fall/Main/Fourth-iteration)
 
 
