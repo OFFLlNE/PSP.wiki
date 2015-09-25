@@ -16,6 +16,6 @@
 3.1
 
 ## 4. Response time
-*4.1 Response to an User click has to be under 2 seconds (Loading an image, making a simple click on any logo(window, exit, cars, robots, etc))
+4.1 Response to an User click has to be under 2 seconds (Loading an image, making a simple click on any logo(window, exit, cars, robots, etc))
 
-*4.2 Algorithm that gives an user regular parking lot and Pit Stop parking lot solution has to be done under 10 seconds
+4.2 Algorithm that gives an user regular parking lot and Pit Stop parking lot solution has to be done under 10 seconds
