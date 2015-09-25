@@ -1,8 +1,8 @@
-**Lauri Välja** (valjalauri@gmail.com): Team Leader, Public relations, Github Wiki, Tester, Front-end
+**Lauri Välja** (valjalauri@gmail.com): Team Leader, Public relations, Github Wiki
 
 **Laimis Dalke** (laimis94@hotmail.com): Back-end Programmer
 
-**Priit Kalda** (priit.kalda@eesti.ee): Front-end Programmer
+**Priit Kalda** (priit.kalda@eesti.ee): Github Wiki, Tester
 
 **Erki Lomp** (lomperki@gmail.com): Back-end Programmer
 
