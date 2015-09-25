@@ -1,13 +1,16 @@
-*Parking lot details(cars, robots, parking spaces etc.) have to be 2 clicks away after launching the application
+## 1. Usability
+1.1 User actions must not create menus/screens deeper than 3 steps
+1.2 User has to be able to choose amount of robots on main screen
+1.3 User has to be able to choose speed of robots on main screen
+1.4 User has to be able to choose amount of cars on main screen
+1.5 User has to be able to change parking lot details manually
 
-*Algorithm has to convert normal parking lot to robot parking lot into in under than 10 seconds
+## 2. Performance
+2.1
 
-*Robot amount has to be changable 1-2 clicks
+## 3. Failure Management
+3.1
 
-*Robot speed has to be changable in 1-3 clicks
-
-*Changing the amount of cars in the parking lot has to be on the main menu (1-2 click away)
-
-*Respond to user actions within 2 seconds
-
-*User has to be able to change parking lot details manually
+## 4. Response time
+4.1 Response to an User click has to be under 2 seconds (Loading an image, making a simple click on any logo(window, exit, cars, robots, etc))
+4.2 Algorithm that gives an user regular parking lot and Pit Stop parking lot solution has to be done under 10 seconds
