@@ -27,3 +27,10 @@ Main topics we did discuss with our mentor in our sessions
 * Make Bitbucket accounts
 * next weeks mentoring session will be held via Skype
 * Use trello or something like that to make a specific plan when we plan to do something
+
+## Session 3
+
+* Set up our environment where we will start working (eg. Sikuli script)
+* Continuous integration
+* Have one of the functional requirements done for 2nd iteration
+* mockups
