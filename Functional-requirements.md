@@ -1,8 +1,8 @@
 1. Allows the user to draw the shape of the parking lot (including the doors, windows, elevators etc) from a jpg or other image file [#6](https://github.com/OFFLlNE/PSP/issues/6)
 
-2. Program Calculates two different optimal parking models based on the shape (a standard car park ([On the right](http://tinyurl.com/q488z9w)) and the Pit Stop solution([On the left](http://tinyurl.com/q488z9w))) [#7](https://github.com/OFFLlNE/PSP/issues/7)
+2. Program Calculates two different optimal parking models based on the shape (a standard car park ([On the right](http://i.imgur.com/4mIZdG7.jpg)) and the Pit Stop solution([On the left](http://i.imgur.com/4mIZdG7.jpg))) [#7](https://github.com/OFFLlNE/PSP/issues/7)
 
-3. Program shows a comparison of the number of parking spaces between a standard car park and the Pit Stop solution([According to those examples](http://tinyurl.com/q488z9w) there would be shown 16 vs 30 parking spaces) [#8](https://github.com/OFFLlNE/PSP/issues/8)
+3. Program shows a comparison of the number of parking spaces between a standard car park and the Pit Stop solution([According to those examples](http://i.imgur.com/4mIZdG7.jpg) there would be shown 16 vs 30 parking spaces) [#8](https://github.com/OFFLlNE/PSP/issues/8)
 
 4. Allows the User to modify the time of the movement of robots in real time
 
