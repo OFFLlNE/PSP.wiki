@@ -28,7 +28,7 @@ Main topics we did discuss with our mentor in our sessions
 * next weeks mentoring session will be held via Skype
 * Use trello or something like that to make a specific plan when we plan to do something
 
-## Session 3
+## Session 4
 
 * Set up our environment where we will start working (eg. Sikuli script)
 * Continuous integration
