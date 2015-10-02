@@ -1,4 +1,4 @@
-We met our client face-to-face on 14th September.
+### First client meeting in 14th September
 
 We demonstrated our visual prototype to the client and got a very good feedback regarding that and also some things that he wanted to see there.
 
@@ -8,3 +8,12 @@ We demonstrated our visual prototype to the client and got a very good feedback 
 * Add cars and robots to see a visual demo how the parking lot will work
 * Program user could enter and image file of his parking lot and this will be made into robot parking lot in our program
 * Some tests to see real-life situation in the parking lot
+
+
+### 1st October
+
+* Parking lot is based on such robot movement as shown in this [video](https://www.youtube.com/watch?v=FeVghhvw9dQ) 
+* Robot is moving under platforms (skis)
+* Whole parking lot is filled with parking spaces - no robot movement pathways
+* We should create a simplified working demo on 4x4 parking lot with 2 robots and 2 entrances
+* We need to have a meeting with Suido (Masters student who also works on this project) to discuss about the project in more detail
