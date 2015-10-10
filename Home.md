@@ -15,6 +15,6 @@ The program will be written in Java. The source code will be maintained using Ec
 
 **[Team members & roles](https://github.com/OFFLlNE/PSP/wiki/Team-members-&-roles)**
 
-[Meetings with our client](https://github.com/OFFLlNE/PSP/wiki/1st-meeting-with-our-client)
+[Meetings with our client](https://github.com/OFFLlNE/PSP/wiki/Client-meetings)
 
 [Mentoring sessions](https://github.com/OFFLlNE/PSP/wiki/Mentoring-sessions)
