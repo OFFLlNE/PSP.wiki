@@ -19,4 +19,4 @@ We demonstrated our visual prototype to the client and got a very good feedback 
 * We need to have a meeting with Suido (Masters student who also works on this project) to discuss about the project in more detail
 
 ### 13th October
- *Soon to be coming
+ * Soon to be coming
