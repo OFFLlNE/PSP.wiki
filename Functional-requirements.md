@@ -11,3 +11,6 @@
 6. Allows the User to modify the number of robots he wants in the parking lot [#10](https://github.com/OFFLlNE/PSP/issues/10)
 
 7. Help menu for user to see the meaning of different symbols when drawing the parking lot in the program [#11](https://github.com/OFFLlNE/PSP/issues/11)
+
+
+##[Detailed Requirements](https://docs.google.com/document/d/1Ut-hBLhTB5tdKRMb4tjliEdVAStHTwsaM8CrcTRu--U/edit?usp=sharing)
