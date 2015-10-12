@@ -11,7 +11,7 @@ For example an user inserts his parking lot image (jpg,png) into the file. It op
 
 The program will be written in Java. The source code will be maintained using Eclipse IDE default project format. Compilation will also be done using vanilla Eclipse tools.
 
-**Technologies used:** Github, Bitbucket (potentially), SourceTree, Eclipse IDE, Java runtime environment
+**Technologies used:** Github, SourceTree, Eclipse IDE, Java runtime environment
 
 **[Team members & roles](https://github.com/OFFLlNE/PSP/wiki/Team-members-&-roles)**
 
