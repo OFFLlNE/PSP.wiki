@@ -17,6 +17,7 @@ We demonstrated our visual prototype to the client and got a very good feedback 
 * Whole parking lot is filled with parking spaces - no robot movement pathways
 * We should create a simplified working demo on 4x4 parking lot with 2 robots and 2 entrances
 * We need to have a meeting with Suido (Masters student who also works on this project) to discuss about the project in more detail
+* Clients loved our progress so far
 
-### 13th October
- * Soon to be coming
+### 12th October
+* Shared our project with our client so he could run it from home and test out the functionalities we have added
