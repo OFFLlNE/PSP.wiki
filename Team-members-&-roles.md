@@ -8,3 +8,5 @@
 
 Front end - visual side of the program for the Client
 Back end - make the system itself work and make algorithms([#2 and #3](https://github.com/OFFLlNE/PSP/wiki/Functional-requirements)) for the program
+
+[Workload](https://docs.google.com/spreadsheets/d/1OuCGpvD8auPTHbgH3EnaocIXjdUv3V2v9CKfRTSeSHQ/edit?usp=sharing)
