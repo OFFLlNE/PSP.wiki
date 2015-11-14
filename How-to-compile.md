@@ -23,12 +23,12 @@ java -cp target/PSP-1.0.jar application.Main c:/parking/park_1.dat 400
 
 this way application will open the park_1.dat, fill the park with robot parking spots, and will exit after that and will then compare the number of them to the number you entered as a second launch argument. It is useful for testing with multiple files. For example maven_thingy.bat does this:
 
-`call mvn package
+```call mvn package
 java -cp target/PSP-1.0.jar application.Main levels/levels.dat 400
 java -cp target/PSP-1.0.jar application.Main levels/levels2.dat 218
 java -cp target/PSP-1.0.jar application.Main levels/levels3.dat 203
 call mvn clean
-pause`
+pause```
 
 After closing, you should also type
 
