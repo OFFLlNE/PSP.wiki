@@ -9,6 +9,8 @@ For example an user inserts his parking lot image (jpg,png) into the file. It op
 
 **[Project Plan](https://github.com/OFFLlNE/PSP/wiki/Project-plan)**
 
+**[How to compile](https://github.com/OFFLlNE/PSP/wiki/How-to-compile)**
+
 The program will be written in Java. The source code will be maintained using Eclipse IDE default project format. Compilation will also be done using vanilla Eclipse tools.
 
 **Technologies used:** Github, SourceTree, Eclipse IDE, Java runtime environment
