@@ -9,3 +9,8 @@ Mostly everything went well. Making the project was just a little difficult beca
 
 ### What went not so well
 Documentation of the work. On multiple occasions we forgot to add tags, commits to issues, comments etc. Just those simple things made the progress of the project a little harder
+
+### What can be done in the future
+There are some things that could be done in the future for this project. For example make the algorithm work with multiple entrances.
+Adding multiple robots to move the cars. 
+Make the user to be able to place cars into the parking lot.
