@@ -13,6 +13,6 @@ Documentation of the work. On multiple occasions we forgot to add tags, commits 
 ### What can be done in the future
 There are some things that could be done in the future for this project. 
 For example make the algorithm work with multiple entrances.
+Make the user to be able to place cars into the parking lot.
 Adding multiple robots to move the cars. (Non-functional requirement 1.2)
 * This was not implemented because it would need many more hours put into the project and we think that there is currently already enough put into the project and it works well.
-Make the user to be able to place cars into the parking lot.
