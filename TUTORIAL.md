@@ -1,3 +1,5 @@
+###NEEDS to have 1.8+ Java version
+
 1. You need to run the program "runnable_test_build_6.jar".
 2. Choose your parking lot image by clicking "Choose image" button, where you would have to locate your parking lot plan .PNG file
 3. After your parking lot is opened you need to start marking down all the boundaries(walls, pillars, outer part of the parking lot)
