@@ -4,7 +4,7 @@
 
 https://www.youtube.com/watch?v=aOsk_pAvwHU
 
-###Manual tutorial
+###Manual
 
 1. You need to run the program "runnable_test_build_6.jar".
 2. Choose your parking lot image by clicking "Choose image" button, where you would have to locate your parking lot plan .PNG file
