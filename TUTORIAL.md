@@ -6,7 +6,7 @@ https://www.youtube.com/watch?v=aOsk_pAvwHU
 
 ###Manual
 
-1. You need to run the program "runnable_test_build_6.jar".
+1. You need to run the program "PSP".
 2. Choose your parking lot image by clicking "Choose image" button, where you would have to locate your parking lot plan .PNG file
 3. After your parking lot is opened you need to start marking down all the boundaries(walls, pillars, outer part of the parking lot)
 * You need to choose the Red box and then start filling your parking lot with the red where is any object where cannot be a parking space
